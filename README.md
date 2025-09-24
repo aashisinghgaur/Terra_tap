@@ -6,7 +6,7 @@
 Climate change is rapidly altering ecosystems, but people don’t have an easy way to visualize these changes in a simple, interactive format.
 
 ## 💡 Our Solution
-We designed *Terra_Tap, a no-code app prototype built in **Figma*, that helps users observe and understand the impact of climate change on regions like the Himalayas, Amazon rainforest, and polar ice caps.  
+We designed *Terra_Tap, a no-code app prototype built in Figma, that helps users observe and understand the impact of climate change on regions like the Himalayas, Amazon rainforest, and polar ice caps.  
 
 ## ✨ Features
 •⁠  ⁠🌐 Interactive globe animation to explore regions  
@@ -26,7 +26,7 @@ We designed *Terra_Tap, a no-code app prototype built in **Figma*, that helps us
 ## 👩‍💻 GitHub Repository
 This repo contains:  
 •⁠  ⁠Project description  
-•⁠  ⁠Screenshots of the app design  
+•⁠  ⁠Embedded Codes 
 •⁠  ⁠Links to prototype & video  
 
 ## 👥 Team Members
